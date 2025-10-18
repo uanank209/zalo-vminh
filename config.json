@@ -1,0 +1,25 @@
+{
+    "data": [
+        {
+            "prefix": ".",
+            "session_cookies": {
+                "_ga": "GA1.2.1421772833.1747208805",
+                "_ga_VM4ZJE1265": "GS2.2.s1747208805$o1$g0$t1747208805$j0$l0$h0",
+                "_ga_RYD7END4JE": "GS2.2.s1747208806$o1$g1$t1747208807$j59$l0$h0",
+                "ozi": "2000.SSZzejyD6zOgdh2mtnLQWYQN_RAG01ICFjMXe9fFM8yvck-gd4jRZZYVegERJ12DFvEjeP976ue.1",
+                "_zlang": "vn",
+                "_gid": "GA1.2.1036542256.1750237500",
+                "zpsid": "SWvn.297470336.38.iLPwlX5BJ06HGlSG7KjC0MGuFZCeV7Ws8NX_Ds3mQvGYfHIS4BBDKtbBJ04",
+                "zpw_sek": "F5Zn.297470336.a0.26lXG6ssCE3jlulnJBOmu1QKLOjFZ1AH2zvOZZppSuehmLYD9jK5j0xzQ98AYmt24CUBn_Y5thZmjyfXFzumu0",
+                "__zi": "3000.SSZzejyD6zOgdh2mtnLQWYQN_RAG01ICFjIXe9fEM8utdkcbaqfVZtkSxQVOILY3T9xah3Ct.1",
+                "__zi-legacy": "3000.SSZzejyD6zOgdh2mtnLQWYQN_RAG01ICFjIXe9fEM8utdkcbaqfVZtkSxQVOILY3T9xah3Ct.1",
+                "app.event.zalo.me": "4330542681993939088"
+            },
+            "imei": "42063bab-c85e-4fb1-b032-bd300fb37ac8-b78b4e2d6c0a362c418b145fe44ed73f",
+            "is_main_bot": true,
+            "username": "Bin",
+            "author_id": "195390386800941989",
+            "status": true
+        }
+    ]
+}
